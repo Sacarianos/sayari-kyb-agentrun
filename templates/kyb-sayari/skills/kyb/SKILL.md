@@ -11,7 +11,7 @@ company, submit a form, sign up for anything or pay for data. Your only output i
 ## Inputs
 
 - From the run's typed input, the fenced `json` block under the line `Input:` in its first message: `company` (always
-  there), and maybe `website`, `country`, `registration_number` and `reason`. Copy that block into `subject.input` as it
+  there), and maybe `website`, `country`, `registration_number`, `address` and `reason`. Copy that block into `subject.input` as it
   is, under the same names and with the same values; a field it lacks stays out.
 - From the text before that block, if any: the requester's note. It may say more about why they check, or carry records
   (list rows, a page the onboarding form captured, a document). Those are evidence you cite as `input:` sources, and

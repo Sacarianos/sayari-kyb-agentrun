@@ -23,7 +23,7 @@ Plan 6 to 8 Sayari calls a run. They do not count against the fetch plan's web f
 1. Find the company's **legal name** first, from its registry or its site's legal footer (the step 1 you already
    follow). Sayari matches legal names: "Bosch" resolves to four other companies; "Robert Bosch GmbH" to the right one.
 2. Call `sayari_resolve` with the legal name, the country as alpha-3, and the registered address when you have it.
-   When the requester's note carries an address, pass it as written.
+   When the input has an `address`, pass it as written.
 3. A candidate is the subject only when it agrees with the registry record on a strong identifier: the same LEI or
    registry number (from `sayari_entity`'s `identifiers`), or the same registered address. The same name alone is weak.
    When no candidate agrees, say so in `limitations` and use no Sayari finding about any of them: two companies are
