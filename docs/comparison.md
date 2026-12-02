@@ -127,3 +127,15 @@ From sayari-kyb to the template:
 - **Sayari needs the legal name.** Resolving "Bosch" returns four other entities. sayari-kyb
   resolves "Robert Bosch GmbH" (the legal name it finds first). The agent should take the
   legal name from the registry before asking Sayari.
+- **On WSL, the Claude login check and the runs disagree.** The console said "signed in",
+  because it found the Windows `claude` on the PATH. Runs use the Linux Claude Code AgentRun
+  installs in `~/.agentrun/harnesses/claude-agent/`, which had no login, so every run failed
+  as signed out until that binary ran `/login` in WSL.
+- **Applying a template resets the harness.** Re-applying `kyb-sayari` to its agent set the
+  harness back to the template's `pi`, though the docs say a host-set harness is kept.
+- **A Claude Pro plan fits one or two KYB runs per 5-hour window.** A run takes 400k to 900k
+  tokens. A run that hits the limit fails partway and its work is lost.
+- **AgentRun keeps only 500-character previews of what a run read.** Checking a report's
+  claims against its sources means fetching them again.
+- **Corrections work as described.** A grade's words went into `corrections.md` word for
+  word (commit `44f557a` in the agent's learning repo), and the next runs followed them.
