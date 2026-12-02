@@ -4,4 +4,5 @@ This package is a modified copy of the `kyb` template package from AgentRun
 the Apache License, Version 2.0 (see LICENSE).
 
 Changes: renamed to kyb-sayari; added a Sayari MCP need (agent.md), rules/SAYARI.md, the
-Sayari steps in skills/kyb/SKILL.md, and red flags RF25 to RF27 in rules/RED-FLAGS.md.
+Sayari steps in skills/kyb/SKILL.md, red flags RF25 to RF27 in rules/RED-FLAGS.md, and an
+optional `address` input (agent.md, kyb.schema.json).
