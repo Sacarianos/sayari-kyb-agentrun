@@ -1,0 +1,7 @@
+This package is a modified copy of the `kyb` template package from AgentRun
+(https://github.com/Parcha-ai/agentrun, packages/serve/templates/kyb), as bundled with
+@parcha/agentrun-serve in AgentRun 0.4.14. Copyright 2026 Parcha Labs, Inc. Licensed under
+the Apache License, Version 2.0 (see LICENSE).
+
+Changes: renamed to kyb-sayari; added a Sayari MCP need (agent.md), rules/SAYARI.md, the
+Sayari steps in skills/kyb/SKILL.md, and red flags RF25 to RF27 in rules/RED-FLAGS.md.
