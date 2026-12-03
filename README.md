@@ -86,6 +86,12 @@ flowchart TD
   replays it on the past inputs, and promotes it only if it agrees with the agent's own
   verdicts. The runner logs `learned_workflow_calls` per run to show when it starts serving.
 
+**Result (25 runs, 2026-12-02):** corrections worked. The learned workflow didn't: AgentRun
+compiled at run 20 and revised at run 21, the checker refused both drafts, and it stopped,
+having spent about 1.8 million extra tokens. Details and a verdict comparison with sayari-kyb
+are in [docs/learning-results.md](docs/learning-results.md). Rebuilding sayari-kyb's own
+design as an AgentRun workflow is in [docs/workflow-design.md](docs/workflow-design.md).
+
 ## Run it
 
 You need AgentRun running locally (`npx @parcha/agentrun`, here 0.4.14 as a systemd user
